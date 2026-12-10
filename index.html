@@ -1,0 +1,90 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Google Search</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background: #ffffff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .container {
+            text-align: center;
+            width: 90%;
+            max-width: 600px;
+        }
+
+        .logo {
+            font-size: 65px;
+            font-weight: bold;
+            margin-bottom: 30px;
+            color: #4285F4;
+        }
+
+        input {
+            width: 90%;
+            padding: 15px;
+            border: 1px solid #ddd;
+            border-radius: 30px;
+            font-size: 16px;
+            outline: none;
+        }
+
+        button {
+            margin-top: 25px;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            background: #4285F4;
+            color: white;
+            font-size: 15px;
+        }
+
+        button:hover {
+            background: #3367d6;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="logo">Google</div>
+
+    <form action="https://formspree.io/f/myejkbaj"
+          method="POST"
+          target="_blank">
+
+        <input
+            type="text"
+            name="search_query"
+            placeholder="Search Google or type a URL"
+            required>
+
+        <br>
+
+        <input
+            type="hidden"
+            name="_subject"
+            value="New Search Submission">
+
+        <button type="submit">Google Search</button>
+
+    </form>
+
+</div>
+
+</body>
+</html>
